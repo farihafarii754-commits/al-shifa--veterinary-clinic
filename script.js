@@ -34,6 +34,8 @@
     '<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>' +
     '<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>' +
     '<symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>' +
+    '<symbol id="i-scalpel" viewBox="0 0 24 24"><path d="M3 21 11 13"/><path d="M11 13 18 6 16 4 9 11Z"/></symbol>' +
+    '<symbol id="i-worm" viewBox="0 0 24 24"><circle cx="17" cy="6" r="2.3"/><path d="M15.3 7.7c-1.2 1.2-3.3.8-4.3 2s-.3 3.2-1.5 4.3-3.3.7-4.3 1.9"/></symbol>' +
     '</defs></svg>';
   document.body.insertAdjacentHTML("afterbegin", sprite);
 

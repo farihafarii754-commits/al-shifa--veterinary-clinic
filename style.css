@@ -119,7 +119,7 @@ section[id]{scroll-margin-top:var(--header-h)}
 .more-inner p{color:var(--muted);font-size:.95rem}
 
 /* Services */
-.cards5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.cards5{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 20px;text-align:center;box-shadow:var(--shadow-sm);transition:transform .3s,box-shadow .3s,border-color .3s}
 .svc:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:#a9d8c6}
 .svc .ic-wrap{width:68px;height:68px;margin:0 auto 16px;border-radius:50%;background:var(--mint-100);display:grid;place-items:center;color:var(--teal-700);font-size:2rem;transition:background .3s,color .3s}
@@ -200,7 +200,7 @@ section[id]{scroll-margin-top:var(--header-h)}
 /* Reveal */
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}.d6{transition-delay:.48s}
 
 /* ==========================================================
    Products page
@@ -278,8 +278,6 @@ body.lock{overflow:hidden}
   .nav-cta .btn{padding:0;width:46px}
   .cards5{grid-template-columns:repeat(6,minmax(0,1fr))}
   .cards5 .svc{grid-column:span 2}
-  .cards5 .svc:nth-child(4){grid-column:2/4}
-  .cards5 .svc:nth-child(5){grid-column:4/6}
   .about-grid{grid-template-columns:1fr 1fr}
   .about-grid .info-card{grid-column:1/-1}
 }
@@ -311,7 +309,7 @@ body.lock{overflow:hidden}
   .section{padding:60px 0}
   .about-grid{grid-template-columns:1fr}
   .cards5{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-  .cards5 .svc,.cards5 .svc:nth-child(4),.cards5 .svc:nth-child(5){grid-column:auto}
+  .cards5 .svc{grid-column:auto}
   .cards5 .svc{padding:24px 12px}
   .cards5 .svc h3{font-size:1rem}
   .cards5 .svc:last-child{grid-column:1/-1}

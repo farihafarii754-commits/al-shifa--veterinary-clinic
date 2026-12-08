@@ -21,7 +21,7 @@ Plain HTML / CSS / JavaScript. No build step, no frameworks.
 | `assets/images/doctor/` | The doctor's real photo, saved as `doctor.jpg` |
 
 ## Things to know
-- **Doctor photo:** the client's real photo of Dr. Afaq Ahmad Jamali is already in place at `assets/images/doctor/doctor.jpg`. To swap it later, replace that file with another `doctor.jpg` (same filename).
+- **Doctor photo:** the client's real photo of Dr. Afaque Ahmad Jamali is already in place at `assets/images/doctor/doctor.jpg`. To swap it later, replace that file with another `doctor.jpg` (same filename).
 - **Location:** the clinic address is set to the exact client-provided text "Rajo Nizamani, Dars Muhla, TMK" everywhere it appears (hero/about card, Contact section, map card, footer, page title). The Contact section's map embeds "Rajo Nizamani, Dars Muhla, Tando Muhammad Khan, Sindh, Pakistan" (the same address spelled out for Google Maps) with a "Get Directions" button and an "Open in Google Maps" link — no address or coordinates were invented beyond what the client gave.
 - **Contact numbers** live in `script.js` (top of file): `PHONE_TEL` and `WA_NUMBER`.
 - **Adding a product later:** add the photo to `assets/images/products/` and add an entry to `products-data.js`.
