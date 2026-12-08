@@ -1,0 +1,50 @@
+Web-safe filename  <-  original filename from the client's ZIP
+(pictures are byte-for-byte copies; only the file names were made URL-safe)
+
+product-01.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.20 PM.jpeg
+product-02.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.20 PM (1).jpeg
+product-03.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.21 PM.jpeg
+product-04.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.24 PM.jpeg
+product-05.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.25 PM.jpeg
+product-06.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.25 PM (1).jpeg
+product-07.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.26 PM.jpeg
+product-08.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.27 PM.jpeg
+product-09.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.28 PM.jpeg
+product-10.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.28 PM (1).jpeg
+product-11.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.29 PM.jpeg
+product-12.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.30 PM.jpeg
+product-13.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.30 PM (1).jpeg
+product-14.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.31 PM.jpeg
+product-15.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.31 PM (1).jpeg
+product-16.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.32 PM.jpeg
+product-17.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.33 PM.jpeg
+product-18.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.33 PM (1).jpeg
+product-19.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.34 PM.jpeg
+product-20.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.34 PM (1).jpeg
+product-21.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.35 PM.jpeg
+product-22.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.35 PM (1).jpeg
+product-23.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.36 PM.jpeg
+product-24.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.36 PM (1).jpeg
+product-25.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.37 PM.jpeg
+product-26.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.37 PM (1).jpeg
+product-27.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.37 PM (2).jpeg
+product-28.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.38 PM.jpeg
+product-29.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.38 PM (1).jpeg
+product-30.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.39 PM.jpeg
+product-31.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.39 PM (1).jpeg
+product-32.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.40 PM.jpeg
+product-33.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.40 PM (1).jpeg
+product-34.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.41 PM.jpeg
+product-35.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.41 PM (1).jpeg
+product-36.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.41 PM (2).jpeg
+product-37.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.42 PM.jpeg
+product-38.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.42 PM (1).jpeg
+product-39.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.43 PM.jpeg
+product-40.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.43 PM (1).jpeg
+product-41.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.44 PM.jpeg
+product-42.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.44 PM (1).jpeg
+product-43.jpg  <-  WhatsApp Image 2026-09-27 at 10.54.45 PM.jpeg
+product-44.jpg  <-  WhatsApp Image 2026-09-27 at 10.59.54 PM.jpeg
+product-45.jpg  <-  WhatsApp Image 2026-09-27 at 11.00.56 PM.jpeg
+product-46.jpg  <-  WhatsApp Image 2026-09-27 at 11.00.56 PM (1).jpeg
+product-47.jpg  <-  WhatsApp Image 2026-09-27 at 11.00.57 PM.jpeg
