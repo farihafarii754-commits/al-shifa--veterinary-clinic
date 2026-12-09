@@ -5,7 +5,7 @@
   "use strict";
 
   var CLINIC = "Al-Shifa Veterinary Clinic & Store";
-  var PHONE_TEL = "03488184889";        // 0348 8184889
+  var PHONE_TEL = "03199232431";        // 0319 9232431
   var WA_NUMBER = "923488184889";       // same number, international format (Pakistan +92)
 
   window.AS = {
